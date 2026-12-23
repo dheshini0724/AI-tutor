@@ -1,0 +1,6 @@
+{
+  "name": "LensCode AI Tutor",
+  "description": "Team 3 personalised AI tutor, adaptive scaffolding studio, and faculty review console aligned with Tandem's BKT diagnostics and contract architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
